@@ -1,0 +1,8 @@
+Phone screen with Dana Whitfield, 32 minutes. Dana is currently a senior infrastructure
+engineer and was a strong communicator throughout. Deep hands-on experience with AWS and
+Terraform, has run production Kubernetes clusters at scale, and writes a lot of Python for
+internal tooling. Mentioned data engineering work building ETL pipelines. Looking for a
+fully remote role and would like to stay around the 160-170k range. One concern: hasn't
+worked in a regulated industry before, so the compliance-heavy client may be a stretch.
+Overall an impressive candidate. Follow up: send Dana the platform engineer JD and schedule
+a technical interview with the hiring manager next week. Candidate to send updated resume.

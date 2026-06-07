@@ -1,0 +1,355 @@
+{
+  "shortlist_id": "SL-caa3ab",
+  "client_name": "Acme Robotics",
+  "job": {
+    "id": "J-2001",
+    "title": "Senior Platform Engineer",
+    "seniority": "senior",
+    "work_pref": "remote",
+    "comp_min": 150000,
+    "comp_max": 185000,
+    "required_skills": [
+      "Python",
+      "AWS",
+      "Terraform",
+      "Kubernetes"
+    ],
+    "nice_skills": [
+      "Data Engineering",
+      "Docker"
+    ],
+    "location": "Remote"
+  },
+  "created_at": "2026-06-06T02:27:26.287928+00:00",
+  "entries": [
+    {
+      "candidate_id": "C-1001",
+      "candidate_name": "Dana Whitfield",
+      "score": 92,
+      "band": "strong",
+      "rationale": "Dana Whitfield scores 92 (strong) for Senior Platform Engineer. Strongest factor: required_skills (4/4 required skills; has aws, kubernetes, python, terraform). Biggest drag: nice_skills (1/2 nice-to-haves).",
+      "status": "selected",
+      "note": "Client wants to interview first.",
+      "candidate": {
+        "skills": [
+          "Python",
+          "AWS",
+          "Terraform",
+          "Kubernetes",
+          "Data Engineering",
+          "SQL"
+        ],
+        "seniority": "senior",
+        "work_pref": "remote",
+        "desired_comp": 165000,
+        "location": "San Diego, CA"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 1.0,
+          "weight": 0.45,
+          "detail": "4/4 required skills; has aws, kubernetes, python, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.5,
+          "weight": 0.15,
+          "detail": "1/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 1.0,
+          "weight": 0.2,
+          "detail": "senior vs senior (exact)"
+        },
+        {
+          "name": "work_pref",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "remote vs remote (compatible)"
+        },
+        {
+          "name": "comp",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "desired 165,000 within band 150,000-185,000"
+        }
+      ]
+    },
+    {
+      "candidate_id": "C-1008",
+      "candidate_name": "Aisha Okafor",
+      "score": 92,
+      "band": "strong",
+      "rationale": "Aisha Okafor scores 92 (strong) for Senior Platform Engineer. Strongest factor: required_skills (4/4 required skills; has aws, kubernetes, python, terraform). Biggest drag: nice_skills (1/2 nice-to-haves).",
+      "status": "candidate",
+      "note": "",
+      "candidate": {
+        "skills": [
+          "Python",
+          "AWS",
+          "Terraform",
+          "Kubernetes",
+          "Data Engineering",
+          "SQL",
+          "Airflow"
+        ],
+        "seniority": "senior",
+        "work_pref": "remote",
+        "desired_comp": 168000,
+        "location": "Atlanta, GA"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 1.0,
+          "weight": 0.45,
+          "detail": "4/4 required skills; has aws, kubernetes, python, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.5,
+          "weight": 0.15,
+          "detail": "1/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 1.0,
+          "weight": 0.2,
+          "detail": "senior vs senior (exact)"
+        },
+        {
+          "name": "work_pref",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "remote vs remote (compatible)"
+        },
+        {
+          "name": "comp",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "desired 168,000 within band 150,000-185,000"
+        }
+      ]
+    },
+    {
+      "candidate_id": "C-1006",
+      "candidate_name": "Lena Kowalski",
+      "score": 78,
+      "band": "strong",
+      "rationale": "Lena Kowalski scores 78 (strong) for Senior Platform Engineer. Strongest factor: required_skills (4/4 required skills; has aws, kubernetes, python, terraform). Biggest drag: nice_skills (0/2 nice-to-haves).",
+      "status": "candidate",
+      "note": "",
+      "candidate": {
+        "skills": [
+          "AWS",
+          "Terraform",
+          "Kubernetes",
+          "Python",
+          "Observability",
+          "Platform Engineering"
+        ],
+        "seniority": "lead",
+        "work_pref": "remote",
+        "desired_comp": 190000,
+        "location": "Remote"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 1.0,
+          "weight": 0.45,
+          "detail": "4/4 required skills; has aws, kubernetes, python, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.0,
+          "weight": 0.15,
+          "detail": "0/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 0.7,
+          "weight": 0.2,
+          "detail": "lead vs senior (adjacent)"
+        },
+        {
+          "name": "work_pref",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "remote vs remote (compatible)"
+        },
+        {
+          "name": "comp",
+          "score": 0.946,
+          "weight": 0.1,
+          "detail": "desired 190,000 above band 150,000-185,000"
+        }
+      ]
+    },
+    {
+      "candidate_id": "C-1004",
+      "candidate_name": "Sofia Marchetti",
+      "score": 77,
+      "band": "strong",
+      "rationale": "Sofia Marchetti scores 77 (strong) for Senior Platform Engineer. Strongest factor: required_skills (4/4 required skills; has aws, kubernetes, python, terraform). Biggest drag: nice_skills (0/2 nice-to-haves).",
+      "status": "candidate",
+      "note": "",
+      "candidate": {
+        "skills": [
+          "Python",
+          "AWS",
+          "Kubernetes",
+          "Terraform",
+          "CI/CD",
+          "Go"
+        ],
+        "seniority": "senior",
+        "work_pref": "hybrid",
+        "desired_comp": 172000,
+        "location": "Austin, TX"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 1.0,
+          "weight": 0.45,
+          "detail": "4/4 required skills; has aws, kubernetes, python, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.0,
+          "weight": 0.15,
+          "detail": "0/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 1.0,
+          "weight": 0.2,
+          "detail": "senior vs senior (exact)"
+        },
+        {
+          "name": "work_pref",
+          "score": 0.2,
+          "weight": 0.1,
+          "detail": "hybrid vs remote (conflict)"
+        },
+        {
+          "name": "comp",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "desired 172,000 within band 150,000-185,000"
+        }
+      ]
+    },
+    {
+      "candidate_id": "C-1005",
+      "candidate_name": "Devin Park",
+      "score": 63,
+      "band": "possible",
+      "rationale": "Devin Park scores 63 (possible) for Senior Platform Engineer. Strongest factor: required_skills (2/4 required skills; has aws, python; missing kubernetes, terraform). Biggest drag: nice_skills (1/2 nice-to-haves).",
+      "status": "candidate",
+      "note": "",
+      "candidate": {
+        "skills": [
+          "Python",
+          "Docker",
+          "AWS",
+          "Linux",
+          "Bash"
+        ],
+        "seniority": "mid",
+        "work_pref": "remote",
+        "desired_comp": 140000,
+        "location": "Denver, CO"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 0.5,
+          "weight": 0.45,
+          "detail": "2/4 required skills; has aws, python; missing kubernetes, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.5,
+          "weight": 0.15,
+          "detail": "1/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 0.7,
+          "weight": 0.2,
+          "detail": "mid vs senior (adjacent)"
+        },
+        {
+          "name": "work_pref",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "remote vs remote (compatible)"
+        },
+        {
+          "name": "comp",
+          "score": 0.867,
+          "weight": 0.1,
+          "detail": "desired 140,000 below band 150,000-185,000"
+        }
+      ]
+    },
+    {
+      "candidate_id": "C-1003",
+      "candidate_name": "Priya Anand",
+      "score": 61,
+      "band": "possible",
+      "rationale": "Priya Anand scores 61 (possible) for Senior Platform Engineer. Strongest factor: required_skills (2/4 required skills; has aws, python; missing kubernetes, terraform). Biggest drag: nice_skills (1/2 nice-to-haves).",
+      "status": "candidate",
+      "note": "",
+      "candidate": {
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "NLP",
+          "AWS",
+          "Data Engineering"
+        ],
+        "seniority": "lead",
+        "work_pref": "remote",
+        "desired_comp": 210000,
+        "location": "Remote"
+      },
+      "components": [
+        {
+          "name": "required_skills",
+          "score": 0.5,
+          "weight": 0.45,
+          "detail": "2/4 required skills; has aws, python; missing kubernetes, terraform"
+        },
+        {
+          "name": "nice_skills",
+          "score": 0.5,
+          "weight": 0.15,
+          "detail": "1/2 nice-to-haves"
+        },
+        {
+          "name": "seniority",
+          "score": 0.7,
+          "weight": 0.2,
+          "detail": "lead vs senior (adjacent)"
+        },
+        {
+          "name": "work_pref",
+          "score": 1.0,
+          "weight": 0.1,
+          "detail": "remote vs remote (compatible)"
+        },
+        {
+          "name": "comp",
+          "score": 0.73,
+          "weight": 0.1,
+          "detail": "desired 210,000 above band 150,000-185,000"
+        }
+      ]
+    }
+  ]
+}

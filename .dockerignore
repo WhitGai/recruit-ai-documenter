@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*/
+.git/
+*.egg-info/
+shortlists.json
+mock_crm_store.json
+docs/*.gif
+.env

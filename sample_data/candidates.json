@@ -1,0 +1,125 @@
+[
+  {
+    "id": "C-1001",
+    "name": "Dana Whitfield",
+    "skills": [
+      "Python",
+      "AWS",
+      "Terraform",
+      "Kubernetes",
+      "Data Engineering",
+      "SQL"
+    ],
+    "seniority": "senior",
+    "work_pref": "remote",
+    "desired_comp": 165000,
+    "location": "San Diego, CA"
+  },
+  {
+    "id": "C-1002",
+    "name": "Marcus Reyes",
+    "skills": [
+      "Salesforce",
+      "Account Management",
+      "Customer Success",
+      "SQL"
+    ],
+    "seniority": "mid",
+    "work_pref": "hybrid",
+    "desired_comp": 110000,
+    "location": "Austin, TX"
+  },
+  {
+    "id": "C-1003",
+    "name": "Priya Anand",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "AWS",
+      "Data Engineering"
+    ],
+    "seniority": "lead",
+    "work_pref": "remote",
+    "desired_comp": 210000,
+    "location": "Remote"
+  },
+  {
+    "id": "C-1004",
+    "name": "Sofia Marchetti",
+    "skills": [
+      "Python",
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "CI/CD",
+      "Go"
+    ],
+    "seniority": "senior",
+    "work_pref": "hybrid",
+    "desired_comp": 172000,
+    "location": "Austin, TX"
+  },
+  {
+    "id": "C-1005",
+    "name": "Devin Park",
+    "skills": [
+      "Python",
+      "Docker",
+      "AWS",
+      "Linux",
+      "Bash"
+    ],
+    "seniority": "mid",
+    "work_pref": "remote",
+    "desired_comp": 140000,
+    "location": "Denver, CO"
+  },
+  {
+    "id": "C-1006",
+    "name": "Lena Kowalski",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Kubernetes",
+      "Python",
+      "Observability",
+      "Platform Engineering"
+    ],
+    "seniority": "lead",
+    "work_pref": "remote",
+    "desired_comp": 190000,
+    "location": "Remote"
+  },
+  {
+    "id": "C-1007",
+    "name": "Tobias Fenn",
+    "skills": [
+      "Java",
+      "Spring",
+      "AWS",
+      "Kubernetes"
+    ],
+    "seniority": "senior",
+    "work_pref": "onsite",
+    "desired_comp": 160000,
+    "location": "Seattle, WA"
+  },
+  {
+    "id": "C-1008",
+    "name": "Aisha Okafor",
+    "skills": [
+      "Python",
+      "AWS",
+      "Terraform",
+      "Kubernetes",
+      "Data Engineering",
+      "SQL",
+      "Airflow"
+    ],
+    "seniority": "senior",
+    "work_pref": "remote",
+    "desired_comp": 168000,
+    "location": "Atlanta, GA"
+  }
+]

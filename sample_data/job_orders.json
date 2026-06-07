@@ -1,0 +1,35 @@
+[
+  {
+    "id": "J-2001",
+    "title": "Senior Platform Engineer",
+    "required_skills": ["Python", "AWS", "Terraform", "Kubernetes"],
+    "nice_skills": ["Data Engineering", "Docker"],
+    "seniority": "senior",
+    "work_pref": "remote",
+    "comp_min": 150000,
+    "comp_max": 185000,
+    "location": "Remote"
+  },
+  {
+    "id": "J-2002",
+    "title": "Salesforce Solutions Lead",
+    "required_skills": ["Salesforce", "Account Management"],
+    "nice_skills": ["Customer Success", "SQL"],
+    "seniority": "senior",
+    "work_pref": "hybrid",
+    "comp_min": 130000,
+    "comp_max": 160000,
+    "location": "Austin, TX"
+  },
+  {
+    "id": "J-2003",
+    "title": "ML Engineering Lead",
+    "required_skills": ["Python", "Machine Learning", "NLP"],
+    "nice_skills": ["AWS", "Data Engineering"],
+    "seniority": "lead",
+    "work_pref": "remote",
+    "comp_min": 190000,
+    "comp_max": 230000,
+    "location": "Remote"
+  }
+]

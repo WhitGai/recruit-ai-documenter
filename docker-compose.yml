@@ -1,0 +1,10 @@
+services:
+  hub:
+    build: .
+    ports:
+      - "8090:8090"
+    environment:
+      - RECRUIT_REPO=local          # set to crm:bullhorn / crm:salesforce for live reads
+      # - ANTHROPIC_API_KEY=        # enables the LLM documenter path
+      # - SLACK_BOT_TOKEN=          # enables live Slack reply posting
+    restart: unless-stopped
